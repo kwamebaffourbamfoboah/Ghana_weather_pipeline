@@ -1,0 +1,18 @@
+{
+    "api_url": "https://api.open-meteo.com/v1/forecast",
+    "timezone": "Africa/Accra",
+    "days": 7,
+    "daily_variables": [
+        "temperature_2m_max",
+        "temperature_2m_min",
+        "precipitation_sum",
+        "wind_speed_10m_max"
+    ],
+    "raw_dir": "data/raw",
+    "cities": [
+        {"name": "Accra",    "latitude": 5.56,   "longitude": -0.20},
+        {"name": "Kumasi",   "latitude": 6.69,   "longitude": -1.62},
+        {"name": "Tamale",   "latitude": 9.41,   "longitude": -0.85},
+        {"name": "Takoradi", "latitude": 4.88,   "longitude": -1.76}
+    ]
+}
